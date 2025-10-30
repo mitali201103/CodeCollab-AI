@@ -1,0 +1,20 @@
+{
+  "name": "codecollabai-server",
+  "version": "1.0.0",
+  "description": "Backend server for CodeCollabAI",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["ide", "collaboration", "websocket"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.14.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "@google/generative-ai": "^0.2.1"
+  }
+}
